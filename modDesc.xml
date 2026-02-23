@@ -1,0 +1,406 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="105" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+    <author>macktrucker921</author>
+    <version>1.0.2.1</version>
+    <title>
+        <en>Dropdeck Trailer - Autoload Bales</en>
+		<de>Dropdeck-Anhänger - Lädt Automatisch Ballen</de>
+		<fr>Remorque Dropdeck À Chargement Automatique De Balles</fr> 	
+    </title>
+    <description>
+ <en><![CDATA[53' (16.15 meter) Dropdeck Trailer with configurable body options
+
+Categories: Trailers, Wood Transport, Cotton Transport, Transport, Low Loaders, Flatbed Trailers
+
+- Standard trailer price: $55,500
+
+Body configurations:
+- Tipper Body: price - $42,000, Standard Capacity - 106,625 Liters
+- Add tipper cover - $1,000
+- Bulk Liquid Transport tank. - $15,000 Can carry all in-game liquids. (Milk, Water, Herbicide, Slurry, Digestate, Liquid Fertlizer, and Fuel)
+- Add Slurry and Digestate spreader - $2,500
+- Ability to adjust slurry spreader working width.
+- Slurry/Digestate spreader has a 24 meter width and is adjustable.
+- Logging Forks: price - $3,500 (Can carry 2 stacks of 8 meter logs easily)
+
+Features:
+- Frame, wood deck, tipper, logging forks, cover, liquid tank, tank trim, and rims are all separately color selectable.
+- Optional rear hitch.
+- Grapes were added to the bulk category for transportation. This also adds Grapes to all in-game trailers that are able to load everything that is listed in the "bulk" category.
+- Un-realistic fill capacity configurations for the tipper, tanker, and slurry spreader.
+- Rear work lights.
+
+Tire configurations:
+- Lizard Standard Dual, Lizard Wide Single, BKT Wide Flotation, Trelleborg T-404 Standard, Trelleborg T-404 Wide, Continental Dual, Nokian Standard, Nokian Wide and Nokian Dual.
+- Can be configured with dual, split, tri, and quad axle configurations.
+
+Autoloading Bale capacities:
+
+-  550 1.2 Meter Conventional Bales.
+-  54 1.8 Meter Square Bales
+-  45 2.2 Meter Square Bales
+-  42 2.4 Meter Square Bales
+-  42 Packed Conventional Bales
+-  40 Hesston Size Bales
+-  52 1.25 Meter Round Bales
+-  42 1.50 Meter Round Bales
+-  34 1.80 Meter Round Bales
+-  13 Round Cotton Bales
+-  3 Square Cotton Bales
+
+- Support for autoloading all bales listed up to the 9x capacity bales.
+
+To use autoload, key "B" starts and stops loading.
+Then key "Y" is for unloading bales using the left mouse button to place them where desired then use the "Y" key to drop them or to unload them directly to the bed for manual unloading.
+After unloading, key "Y" must be pressed again to "reset" the autoloading process for the next load.
+_________________________________________________
+
+Changelog 1.0.2.1 (CURRENT)
+
+- Added Seed Treadment Liquid to the liquid tanker fill types.
+_________________________________________________
+
+Changelog 1.0.2.0
+
+- Added Buffalo milk to the liquid tank configurations.
+- Fixed overlapping bales while autoloading 1.2 meter bales.
+- Added un-realistic autoloading bale configuration.
+- Un-realistic bale capacities are:
+
+-  1100 1.2 Meter Conventional Bales.
+-  108 1.8 Meter Square Bales
+-  90 2.2 Meter Square Bales
+-  84 2.4 Meter Square Bales
+-  84 Packed Conventional Bales
+-  80 Hesston Size Bales
+-  104 1.25 Meter Round Bales
+-  80 1.50 Meter Round Bales
+-  66 1.80 Meter Round Bales
+-  18 Round Cotton Bales
+-  7 Square Cotton Bales
+
+  *NOTE - Your frame rates may suffer greatly depending on your graphics settings when loading or unloading a high quantity of 1.2 meter bales. 
+______________________________________________
+
+Changelog 1.0.1.3
+
+- Fixed collision overlap causing trailer to "push" the tow vehicle wildly while configured with different tire configurations.
+- Cleaned up files and removed redundant texts and translations.
+- Added tension straps to the top deck of the water trailer and slurry spreader configurations.
+- Fixed translations showing "0000000" instead of text.
+_________________________________________________
+
+Changelog 1.0.1.2
+
+- Fixed strapping height limit to allow all bales to be strapped correctly in the un-realistic autoloading bales configuration.
+- Fixed an issue that would not allow a forage harvester to load correctly.
+- Fixed shop camera being too close to trailer.
+- Fixed unused "Work Area" configuration showing up in the shop for the tipper and slurry spreader configurations.
+- Fixed the issue with the collisions causing the trailer to hop when tipping.
+- Added a walking floor option to the tipper body configuration for sellpoints with low ceilings.
+_________________________________________________
+
+Changelog 1.0.0.2
+
+- Fixed the typo in the xml that prevented the trailer from loading the Colossus Unreal Round Cotton Bales.
+_________________________________________________
+
+Changelog 1.0.0.1
+
+- Added support for the Colossus Unreal Round Cotton Bales.
+
+]]></en>
+
+<de><![CDATA[16,15 mètre (53 Fuß) Stufendeck Anhänger mit konfigurierbaren Aufbauoptionen
+
+Shopkategorien: Anhänger, Holztransport, Baumwolltransport, Transport, Tieflader, Flachbett Anhänger\
+
+- Standard-Anhängerpreis: €55.500
+
+Aufbau-Konfigurationen:
+- Kipperaufbau: Preis - €42.000, Standardkapazität - 106.625 L
+- Kipperabdeckung hinzufügen - €1.000
+- Schüttgut-Transporttank. - €15,000 Kann alle im Spiel vorkommenden Flüssigkeiten transportieren. (Milch, Wasser, Herbizid, Gülle, Gärreste, Flüssigdünger und Kraftstoff)
+- Gülle- und Gärresteverteiler hinzufügen - €2,500
+- Möglichkeit, die Arbeitsbreite des Gülleverteilers einzustellen.
+- Der Gülle-/Gärrestverteiler hat eine Breite von 24 Metern und ist einstellbar.
+- Holzfällergabeln: Preis - €3,500 (Kann 2 Stapel von 8 Meter langen Stämmen leicht transportieren)
+
+Merkmale:
+- Rahmen, Holzdeck, Kipper, Ladegabeln, Abdeckung, Flüssigkeitstank, Tankverkleidung und Felgen sind alle einzeln farblich wählbar.
+- Optionale Heckanhängung.
+- Weintrauben wurden der Kategorie Schüttgut für den Transport hinzugefügt. Dies fügt auch Trauben zu allen Anhängern im Spiel hinzu, die in der Lage sind, alles zu laden, was in der Kategorie „Schüttgut“ aufgeführt ist.
+- Unrealistische Füllkapazitätskonfigurationen für den Kipper, den Tankwagen und den Gülleausbringer.
+- Hintere Arbeitsscheinwerfer.
+
+Reifenkonfigurationen:
+- Lizard Standard Dual, Lizard Wide Single, BKT Wide Flotation, Trelleborg T-404 Standard, Trelleborg T-404 Wide, Continental Dual, Nokian Standard, Nokian Wide und Nokian Dual.
+- Kann mit Doppel-, Split-, Drei- und Vierachskonfigurationen konfiguriert werden.
+
+Autoloading-Ballenkapazitäten:
+
+- 550 konventionelle 1,2-Meter-Ballen.
+- 54 1,8-Meter-Quaderballen
+- 45 2,2-Meter-Quaderballen
+- 42 2,4-Meter-Quaderballen
+- 42 verpackte konventionelle Ballen
+- 40 Ballen im Hesston-Format
+- 52 1,25-Meter-Rundballen
+- 42 1,50-Meter-Rundballen
+- 34 1,80-Meter-Rundballen
+- 13 Baumwollrundballen
+- 3 quadratische Baumwollballen
+
+- Unterstützung für das automatische Laden aller aufgeführten Ballen bis hin zu den Ballen mit 9facher Kapazität.
+
+Mit der Taste „B“ wird das automatische Laden gestartet und gestoppt.
+Mit der Taste „Y“ werden die Ballen entladen, indem man sie mit der linken Maustaste an der gewünschten Stelle platziert und dann mit der Taste „Y“ abwirft oder direkt auf das Bett zum manuellen Entladen legt.
+_________________________________________________
+
+Changelog 1.0.2.1 (AKTUELL)
+
+- Saatgutbehandlungsflüssigkeit zu den Fülltypen für Flüssigkeitstankwagen hinzugefügt.
+_________________________________________________
+
+Changelog 1.0.2.0
+
+- Büffelmilch zu den Konfigurationen für Flüssigkeitstanks hinzugefügt.
+
+- Überlappende Ballen beim automatischen Laden von 1,2-Meter-Ballen behoben.
+- Unrealistische Konfiguration für das automatische Laden von Ballen hinzugefügt.
+- Unrealistische Ballenkapazitäten sind:
+
+- 1100 herkömmliche 1,2-Meter-Ballen.
+- 108 quadratische 1,8-Meter-Ballen
+- 90 quadratische 2,2-Meter-Ballen
+- 84 quadratische 2,4-Meter-Ballen
+- 84 gepackte herkömmliche Ballen
+- 80 Ballen in Hesston-Größe
+- 104 runde 1,25-Meter-Ballen
+- 80 runde 1,50-Meter-Ballen
+- 66 Rundballen mit 1,80 Metern Durchmesser
+- 18 runde Baumwollballen
+- 7 quadratische Baumwollballen
+
+  *HINWEIS – Je nach Grafikeinstellungen kann es beim Laden oder Entladen einer großen Anzahl von 1,2-Meter-Ballen zu erheblichen Einbußen bei der Bildwiederholrate kommen. 
+______________________________________________
+
+Changelog 1.0.1.3
+
+- Kollisionsüberlappung behoben, die dazu führte, dass der Anhänger das Zugfahrzeug bei unterschiedlichen Reifenkonfigurationen heftig „schob”.
+- Dateien bereinigt und redundante Texte und Übersetzungen entfernt.
+- Spanngurte zum oberen Deck der Wasseranhänger- und Gülleverteilerkonfigurationen hinzugefügt.
+- Übersetzungen korrigiert, die statt Text „0000000“ anzeigten.
+_________________________________________________
+
+Changelog 1.0.1.2
+
+- Die Begrenzung der Umreifungshöhe wurde korrigiert, damit alle Ballen in der unrealistischen Konfiguration für das automatische Beladen von Ballen korrekt umreift werden können.
+- Ein Problem wurde behoben, durch das eine Feldhäcksler nicht korrekt beladen werden konnte.
+- Die Shop-Kamera war zu nah am Anhänger positioniert.
+- Die nicht verwendete Konfiguration „Arbeitsbereich” wurde im Shop für die Konfigurationen von Kippern und Gülleverteiler korrigiert.
+- Das Problem mit den Kollisionen, die dazu führten, dass der Anhänger beim Kippen hüpfte, wurde behoben.
+- Für Verkaufsstellen mit niedrigen Decken wurde die Muldenkipper-Karosseriekonfiguration um eine Walking-Floor-Option erweitert.
+_________________________________________________
+
+Changelog 1.0.0.2
+
+- Tippfehler im XML-Code behoben, der das Laden der Colossus Unreal Round Cotton Bales durch den Anhänger verhinderte.
+_________________________________________________
+
+
+Changelog 1.0.0.1
+
+- Unterstützung für die Colossus Unreal Round Cotton Bales wurde hinzugefügt.
+
+]]></de>
+
+<fr><![CDATA[Remorque à plate-forme de 16,15 mètre (53 pieds) avec options de carrosserie configurables
+
+Catégories: Remorques, Transport du bois, Transport de coton, Transport, Remorques surbaissées, Remorques plateaux
+
+- Prix de la remorque standard : 55 500 €
+
+Configurations de la carrosserie :
+- Benne basculante : prix - 42 000 €, capacité standard - 106 625 litres
+- Ajout d'un couvercle de benne - 1 000 €
+- Réservoir de transport en vrac. - 15 000 € Peut transporter tous les liquides présents dans le jeu. (Lait, eau, herbicide, lisier, digestat, engrais liquide et carburant)
+- Ajout d'un épandeur de lisier et de digestat - 2 500 €
+- Possibilité d'ajuster la largeur de travail de l'épandeur de lisier.
+- L'épandeur de lisier/digestat a une largeur de 24 mètres et est réglable.
+- Fourches à bois : Prix - 3 500 € (peuvent facilement transporter 2 piles de grumes de 8 mètres de long)
+
+Caractéristiques :
+- Le châssis, le plateau de chargement, la benne, les fourches de chargement, le couvercle, le réservoir de liquide, le revêtement du réservoir et les jantes peuvent tous être colorés individuellement.
+- Attelage arrière en option.
+- Les raisins ont été ajoutés à la catégorie des marchandises en vrac pour le transport. Cela ajoute également des raisins à toutes les remorques du jeu qui sont capables de charger tout ce qui est listé dans la catégorie vrac.
+- Configurations irréalistes de la capacité de remplissage de la benne, de la citerne et de l'épandeur de lisier.
+- Feux de travail arrière.
+
+Configurations des pneus :
+- Lizard Standard Dual, Lizard Wide Single, BKT Wide Flotation, Trelleborg T-404 Standard, Trelleborg T-404 Wide, Continental Dual, Nokian Standard, Nokian Wide et Nokian Dual.
+- Peut être configuré avec des essieux doubles, divisés, triples et quadruples.
+
+Capacité des balles à chargement automatique :
+
+- 550 balles conventionnelles de 1,2 mètre.
+- 54 balles carrées de 1,8 mètre
+- 45 balles carrées de 2,2 mètres
+- 42 balles carrées de 2,4 mètres
+- 42 balles conventionnelles enrubannées
+- 40 balles au format Hesston
+- 52 balles rondes de 1,25 mètre
+- 42 balles rondes de 1,50 mètre
+- 34 balles rondes de 1,80 mètre
+- 13 balles rondes de coton
+- 3 balles de coton carrées
+
+- Prise en charge du chargement automatique de toutes les balles énumérées jusqu'aux balles de capacité 9 fois supérieure.
+
+La touche « B » permet de démarrer et d'arrêter le chargement automatique.
+Le bouton « Y » permet de décharger les balles en les plaçant dans la position souhaitée à l'aide du bouton gauche de la souris, puis en les déposant à l'aide du bouton « Y » ou en les plaçant directement sur le lit pour un déchargement manuel.
+Après le déchargement, le bouton « Y » doit être pressé à nouveau pour « réinitialiser » le processus de chargement automatique pour le chargement suivant.
+_________________________________________________
+
+Changelog  1.0.2.1 (ACTUEL)
+
+- Ajout du liquide de traitement des semences aux types de remplissage des citernes à liquide.
+_________________________________________________
+
+Changelog 1.0.2.0
+
+- Ajout du lait de bufflonne aux configurations du réservoir de liquide.
+- Correction du chevauchement des balles lors du chargement automatique de balles de 1,2 mètre.
+- Ajout d'une configuration de chargement automatique des balles non réaliste.
+- Les capacités de balles non réalistes sont les suivantes :
+
+-  1 100 balles conventionnelles de 1,2 mètre.
+-  108 balles carrées de 1,8 mètre
+-  90 balles carrées de 2,2 mètres
+-  84 balles carrées de 2,4 mètres
+-  84 balles conventionnelles emballées
+-  80 balles de taille Hesston
+-  104 balles rondes de 1,25 mètre
+-  80 balles rondes de 1,50 mètre
+-  66 balles rondes de 1,80 mètre
+-  18 balles rondes de coton
+-  7 balles carrées de coton
+
+  *REMARQUE : votre fréquence d'images peut être considérablement réduite en fonction de vos paramètres graphiques lors du chargement ou du déchargement d'une grande quantité de balles de 1,2 mètre.  
+______________________________________________
+
+Changelog 1.0.1.3
+
+- Correction d'un chevauchement de collision qui provoquait une « poussée » violente de la remorque sur le véhicule tracteur lorsque les deux véhicules étaient équipés de configurations de pneus différentes.
+- Nettoyage des fichiers et suppression des textes et traductions redondants.
+- Ajout de sangles de tension sur le pont supérieur des configurations de remorque à eau et d'épandeur à lisier.
+- Correction des traductions affichant « 0000000 » à la place du texte.
+_________________________________________________
+
+Changelog 1.0.1.2
+
+- Correction de la limite de hauteur de cerclage afin que toutes les balles puissent être cerclées correctement dans la configuration irréaliste de chargement automatique des balles.
+- Correction d'un problème qui empêchait une ensileuse de charger correctement.
+- Correction de la caméra de l'atelier qui était trop proche de la remorque.
+- Correction de la configuration « Zone de travail » inutilisée qui s'affichait dans l'atelier pour les configurations de benne basculante et d'épandeur à lisier.
+- Correction du problème de collisions qui provoquait le sautillement de la remorque lors du basculement.
+- Ajout d'une option de plancher mobile à la configuration de la benne basculante pour les points de vente avec des plafonds bas.
+_________________________________________________
+
+Changelog  1.0.0.2
+
+- Correction d'une faute de frappe dans le fichier xml qui empêchait la remorque de charger les balles de coton rondes Colossus Unreal.
+_________________________________________________
+
+Changelog 1.0.0.1
+
+- Ajout de la prise en charge des balles de coton rondes Colossus Unreal.
+
+]]></fr>
+    </description>
+	
+	<fillTypes filename="fillTypes.xml" />
+	
+    <iconFilename>icon_dropdeckAuto.png</iconFilename>
+    <multiplayer supported="true"/>
+
+    <storeItems>
+		<storeItem rootNode="vehicle" xmlFilename="dropDeckTrailer_Auto.xml"/>
+    </storeItems>
+	
+	<actions>
+		<action name="AXIS_SEMI_COUPLER" axisType="FULL"/>
+	</actions>
+	
+	<inputBinding>
+		<actionBinding action="AXIS_SEMI_COUPLER">
+			<binding device="KB_MOUSE_DEFAULT" input="KEY_period" axisComponent="+" neutralInput="0" index="1"/>
+			<binding device="KB_MOUSE_DEFAULT" input="KEY_comma" axisComponent="-" neutralInput="0" index="1"/>
+			<binding device="GAMEPAD_DEFAULT" input="BUTTON_5 BUTTON_6 AXIS_1-" axisComponent="+" neutralInput="0" index="1"/>
+			<binding device="GAMEPAD_DEFAULT" input="BUTTON_5 BUTTON_6 AXIS_1+" axisComponent="-" neutralInput="0" index="1"/>
+		</actionBinding>
+	</inputBinding>
+	
+	<l10n>
+		<text name="input_AXIS_SEMI_COUPLER_1"><en>Raise/Lower Semi-Coupler</en><de>Heben/Senken der Sattelkupplung</de><fr>Semi-Coupleur Élévation/Abaissement</fr></text>
+		<text name="input_AXIS_SEMI_COUPLER_2"><en>Raise/Lower Semi-Coupler</en><de>Heben/Senken der Sattelkupplung</de><fr>Semi-Coupleur Élévation/Abaissement</fr></text>
+		<text name="configuration_dualNokian"><en>Dual Tires</en><de>Doppelbereifung</de><fr>Pneus Doubles</fr></text>
+		<text name="configuration_bodyConfiguration"><en>Body Configuration</en><de>Aufbau Konfigurationen</de><fr>Configuration du Corps</fr></text>
+		<text name="configuration_valueUnreal"> <en>Unrealistic</en> <de>Unrealistische</de> <fr>Irréaliste</fr> </text>
+		<text name="configuration_tipperBodyColor"><en>Tipper Body Color</en><de>Farbe Kipperaufbau/Rungen</de><fr>Couleur de la carrosserie/ fourche à bois</fr></text>
+		<text name="configuration_logForksColor"><en>Log Forks Color</en><de>Farbe der Logginggabeln</de><fr>Couleur de la Fourche</fr></text>
+		<text name="configuration_tankColor"><en>Tank Color</en><de>Tankfarbe</de><fr>Couleur du Réservoir</fr></text>
+		<text name="configuration_woodNatural"><en>Natural</en><de>Natürlich</de><fr>Naturel</fr></text>
+		<text name="configuration_woodStainable"><en>Stainable</en><de>Beizbar</de><fr>Teintable</fr></text>
+		<text name="configuration_woodStainColor"><en>Wood Color</en><de>Holzfarbe</de><fr>Couleur du Bois</fr></text>
+		<text name="configuration_tankTrimColor"><en>Tank Trim Color</en><de>Farbe der Tankverkleidung</de><fr>Couleur de garniture de réservoir</fr></text>
+		<text name="configuration_addTank"><en>Liquid Tank</en><de>Flüssigkeitstank</de><fr>Ajouter un réservoir de liquide</fr></text>
+		<text name="configuration_addSpreader"><en>Slurry Spreader</en><de>Gülleverteiler</de><fr>Ajouter un épandeur de lisier</fr></text>
+		<text name="configuration_hitchPin"> <en>Pin</en> <de>Stiftkupplung</de> <fr>Épingle</fr> </text>
+		<text name="function_autoloadBaleTrailer"><en>This trailer can automatically load both square and round bales.</en><de>Dieser Anhänger kann automatisch sowohl Quader- als auch Rundballen laden.</de><fr>Cette remorque peut charger automatiquement les balles carrées et rondes.</fr></text>
+		<text name="ui_colorFeline"> <en>Feline</en> <de>Katzenartig</de> <fr>Félin</fr> </text>
+	</l10n>
+	
+	<materialTemplates>
+		<template name="GREEN1"        brand="LIZARD" colorScale="0.1070 0.2086 0.2462" parentTemplate="calibratedPaint"/>
+		<template name="GREEN2"        brand="LIZARD" colorScale="0.0265 0.6592 0.3204" parentTemplate="calibratedPaint"/>
+		<template name="GREEN3"        brand="LIZARD" colorScale="0.0072 0.2758 0.0528" parentTemplate="calibratedPaint"/>
+		<template name="GREEN4"        brand="LIZARD" colorScale="0.0000 1.0000 0.0415" parentTemplate="calibratedPaint"/>
+		<template name="GREEN5"        brand="LIZARD" colorScale="0.488 0.687 0.027"    parentTemplate="calibratedPaint"/>
+		<template name="GREEN6"        brand="LIZARD" colorScale="0 0.09 0.09"          parentTemplate="calibratedPaint"/>
+		<template name="BLUE1"         brand="LIZARD" colorScale="0.0000 0.4047 0.7519" parentTemplate="calibratedPaint"/>
+		<template name="BLUE2"         brand="LIZARD" colorScale="0.0055 0.0170 0.0265" parentTemplate="calibratedPaint"/>
+		<template name="BLUE3"         brand="LIZARD" colorScale="0 0 0.1098"           parentTemplate="calibratedPaint"/>
+		<template name="BLUE4"         brand="LIZARD" colorScale="0 0 0.4"              parentTemplate="calibratedPaint"/>
+		<template name="BERRY"         brand="LIZARD" colorScale="0.1087 0.0210 0.0370" parentTemplate="calibratedPaint"/>
+		<template name="YELLOW1"       brand="LIZARD" colorScale="0.8913 0.6456 0.2120" parentTemplate="calibratedPaint"/>
+		<template name="YELLOW2"       brand="LIZARD" colorScale="0.5054 0.3066 0.0231" parentTemplate="calibratedPaint"/>
+		<template name="VIOLET1"       brand="LIZARD" colorScale="0.0802 0.0513 0.7231" parentTemplate="calibratedPaint"/>
+		<template name="VIOLET2"       brand="LIZARD" colorScale="0.0090 0.0014 0.0619" parentTemplate="calibratedPaint"/>
+		<template name="BROWN1"        brand="LIZARD" colorScale="0.0869 0.0522 0.0320" parentTemplate="calibratedPaint"/>
+		<template name="BROWN2"        brand="LIZARD" colorScale="0.0582 0.0429 0.0235" parentTemplate="calibratedPaint"/>
+		<template name="BROWN3"        brand="LIZARD" colorScale="0.3587 0.1701 0.0446" parentTemplate="calibratedPaint"/>
+		<template name="FELINE_YELLOW" brand="LIZARD" colorScale="1 0.765 0"            parentTemplate="calibratedPaint"/>
+		<template name="FELINE_BLACK"  brand="LIZARD" colorScale="0.153 0.145 0.122"    parentTemplate="calibratedPaint"/>	
+	</materialTemplates>
+	
+	<axisIcons>
+        <icon name="MOVE_BALES_X" filename="icons/moveBalesLeftRight.png"/>
+        <icon name="MOVE_BALES_Y" filename="icons/moveBalesUpDown.png"/>
+		<icon name="MOVE_HITCH_Y" filename="icons/moveHitchUpDown.png"/>
+    </axisIcons>
+	
+	<vehicleTypes>
+		<type name="baleAutoLoad" parent="baseTipper" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="workArea"/>
+            <specialization name="workMode"/>
+            <specialization name="groundReference"/>
+            <specialization name="turnOnVehicle" />
+            <specialization name="baleLoader"/>
+        </type>
+		<type name="manureBarrelBelts" parent="manureBarrel" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="tensionBelts"/>
+        </type>
+	</vehicleTypes>
+	
+</modDesc>

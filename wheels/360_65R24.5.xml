@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<wheel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="$data/shared/xml/schema/wheel.xsd">
+    <brand>LIZARD</brand>
+    <name>LF 921</name>
+    <default>
+        <physics radius="0.57" width="0.36" mass="0.104" tireType="street" frictionScale="1.60" maxLongStiffness="8" maxLatStiffness="100" maxLatStiffnessLoad="2" />
+        <tire filename="wheels/360_65R24.5.i3d" nodeLeft="0|1" nodeRight="0|0" maxDeformation="0.058" sideDeformOffset="0.961" isCareWheel="false" tireTrackAtlasIndex="8" />
+        <outerRim filename="wheels/24.5x14_wheel.i3d" nodeLeft="0|0" nodeRight="0|1"/>
+        <innerRim />
+    </default>
+</wheel>

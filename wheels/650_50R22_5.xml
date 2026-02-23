@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<wheel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="$data/shared/xml/schema/wheel.xsd">
+    <metadata brand="BKT" name="RIDEMAX FL 693 M" category="TRAILER" priority="3" />
+    <default>
+        <physics radius="0.6314" visualOffset="0.005" width="0.65" mass="0.188" tireType="offRoad" frictionScale="1.60" maxLongStiffness="11" maxLatStiffness="130" maxLatStiffnessLoad="2" />
+        <tire filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/650_50R22_5.i3d" nodeLeft="0|0" nodeRight="0|0" maxDeformation="0.0648" tireTrackAtlasIndex="17" hasMudMesh="true" />
+        <outerRim filename="$data/shared/wheels/rims/rim001.i3d" node="0|0" widthAndDiam="20 22.5" />
+        <innerRim filename="$data/shared/wheels/rims/rim001.i3d" nodeLeft="2|0" nodeRight="2|1" widthAndDiam="20 22.5" offset="0.09"/>
+    </default>
+</wheel>
